@@ -1,13 +1,14 @@
-import React from 'react';
-import ReactDOM from 'react-dom';
-
-import Keypad from './components/Keypad';
-import EyesOnMe from './components/EyesOnMe';
+import React from "react";
+import ReactDOM from "react-dom";
+import Keypad from "./components/Keypad";
+import EyesOnMe from "./components/EyesOnMe";
 
 ReactDOM.render(
-  <div>
-    <Keypad />
-    <EyesOnMe />
-  </div>,
-  document.getElementById('root')
+  <React.StrictMode>
+    <div>
+      <Keypad />
+      <EyesOnMe />
+    </div>
+  </React.StrictMode>,
+  document.getElementById("root")
 );
